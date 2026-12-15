@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 — 2026-12-16
+
+- Remove the small gaps where the active tab meets the editor in light and dark modes.
+
 ## 1.0.7 — 2026-11-13
 
 - Unify the theme descriptions in the README and community listing.
